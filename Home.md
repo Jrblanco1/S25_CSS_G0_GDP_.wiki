@@ -19,8 +19,8 @@ as well	as make an AI that can detect potential	attacks through	network
 
 Key Findings
 
-• We found out that Azure is just for saving code so it wasn't needed it at all.
-*  React and Tailwind was for designing our website in front end.
+* We found out that Azure is just for saving code so it wasn't needed it at all.
+* React and Tailwind was for designing our website in front end.
 * We found many of the react files that were predownloaded were useless and were cluttering our hierarchy.
 * We weren't able to get a functioning 2 step authenticator working for our log in process.
 * Ran into many issues with the creation of the second admin account being able to run the website with their own credentials. 
