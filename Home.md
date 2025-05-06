@@ -22,3 +22,6 @@ Key Findings
 * We weren't able to get a functioning 2 step authenticator working for our log in process.
 * Ran into many issues with the creation of the second admin account being able to run the website with their own credentials. 
 * Shortly after we ran into issues with the first admin account getting it to run on remote desktop. where as the second account ran perfectly 
+
+Conclusion 
+In conclusion, we were able to complete almost everything we had been hoping to finish. With the help of ChatGPT helping us figure out the correct code to run in the terminal. We were able to download the packets needed like our react and tailwind files. To help format the website itself. We also were able to find and choose the AI (Genkit) we wanted to implement into our website. Thru trial and error we were able to get both admin accounts up and running being able to run at the same time as each other without conflict. We needed to also create a virtual machine through VirtualBox where we then created an ubuntu VM. Through that VM our website is able to run rather then being its own source code and opening a website it opens our virtual machine allowing you to enter through there.
